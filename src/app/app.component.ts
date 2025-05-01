@@ -23,9 +23,15 @@ import { Component } from '@angular/core';
         <h2><a target="_blank" rel="noopener" href="https://blog.angular.io/">Angular blog</a></h2>
       </li>
     </ul>
+
+    <p>Hello Ashish</p>
     <router-outlet></router-outlet>
   `,
-  styles: []
+  styles: [`
+  p{
+    color: red;
+  }
+    `]
 })
 export class AppComponent {
   title = 'first-ng-app';
